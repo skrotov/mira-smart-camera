@@ -18,3 +18,8 @@
 - Motion detection, EfficientDet object trap, interval and manual modes.
 - Burst 1/3/5, JPEG/PNG, adjustable cooldown; lazy model loading.
 - Device testing pending. Pre-capture and audio trigger not yet implemented.
+
+## v0.2.1 — 2026-12-31
+- Rear-facing camera default; enumerate available video inputs after permission and select by deviceId.
+- Motion sensitivity 0–100%, zero disables detection; live threshold display.
+- Guard camera startup against stale requests. Physical lens availability and device tests pending.
