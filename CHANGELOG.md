@@ -12,3 +12,9 @@
 - Session-only gallery with JPEG download. No persistent storage yet.
 - Models loaded from external CDN; camera frames processed locally.
 - Requires HTTPS and foreground camera permission. Physical iPhone testing pending.
+
+
+## v0.2.0 — 2026-12-31
+- Motion detection, EfficientDet object trap, interval and manual modes.
+- Burst 1/3/5, JPEG/PNG, adjustable cooldown; lazy model loading.
+- Device testing pending. Pre-capture and audio trigger not yet implemented.
